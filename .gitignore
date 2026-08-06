@@ -1,0 +1,11 @@
+build/
+logs/
+coverage/
+csrc/
+simv*
+*.daidir/
+*.vdb/
+*.vpd
+*.fsdb
+*.key
+
